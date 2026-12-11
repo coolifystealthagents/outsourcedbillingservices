@@ -1,0 +1,132 @@
+[
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/automated-billing-workflow-setup",
+        "title": "Automated Billing Workflow Setup",
+        "image": "/service-photos/automated-billing-workflow-setup.webp"
+      },
+      {
+        "path": "/services/billing-audit-preparation",
+        "title": "Billing Audit Preparation",
+        "image": "/service-photos/billing-audit-preparation.webp"
+      },
+      {
+        "path": "/services/billing-compliance-review",
+        "title": "Billing Compliance Review",
+        "image": "/service-photos/billing-compliance-review.webp"
+      },
+      {
+        "path": "/services/billing-data-quality-review",
+        "title": "Billing Data Quality Review",
+        "image": "/design-photography/6949417.webp"
+      },
+      {
+        "path": "/services/billing-exception-handling",
+        "title": "Billing Exception Handling",
+        "image": "/service-photos/billing-exception-handling.webp"
+      },
+      {
+        "path": "/services/billing-performance-reporting",
+        "title": "Billing Performance Reporting",
+        "image": "/service-photos/billing-performance-reporting.webp"
+      },
+      {
+        "path": "/services/billing-process-optimization",
+        "title": "Billing Process Optimization",
+        "image": "/service-photos/billing-process-optimization.webp"
+      },
+      {
+        "path": "/services/billing-reconciliation",
+        "title": "Billing Reconciliation",
+        "image": "/design-photography/8293764.webp"
+      },
+      {
+        "path": "/services/billing-software-integration",
+        "title": "Billing Software Integration Support",
+        "image": "/service-photos/billing-software-integration.webp"
+      },
+      {
+        "path": "/services/billing-system-data-migration",
+        "title": "Billing System Data Migration",
+        "image": "/service-photos/billing-system-data-migration.webp"
+      },
+      {
+        "path": "/services/collections-follow-up",
+        "title": "Collections Follow-Up",
+        "image": "/design-photography/7682353.webp"
+      },
+      {
+        "path": "/services/customer-billing-support",
+        "title": "Customer Billing Support",
+        "image": "/design-photography/7709284.webp"
+      },
+      {
+        "path": "/services/invoice-preparation",
+        "title": "Invoice Preparation",
+        "image": "/design-photography/8872719.webp"
+      },
+      {
+        "path": "/services/month-end-billing-support",
+        "title": "Month-End Billing Support",
+        "image": "/design-photography/5240008.webp"
+      },
+      {
+        "path": "/services/payment-posting",
+        "title": "Payment Posting",
+        "image": "/design-photography/9052475.webp"
+      },
+      {
+        "path": "/services/subscription-billing-support",
+        "title": "Subscription Billing Support",
+        "image": "/design-photography/7129713.webp"
+      },
+      {
+        "path": "/services/usage-billing-administration",
+        "title": "Usage Billing Administration",
+        "image": "/design-photography/8296977.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/claims-administration-outsourcing",
+        "title": "Claims Administration Outsourcing",
+        "image": "/service-photos/claims-administration-outsourcing.webp"
+      },
+      {
+        "path": "/services/credit-memo-administration",
+        "title": "Credit Memo Administration",
+        "image": "/design-photography/19905193.webp"
+      },
+      {
+        "path": "/services/credit-risk-assessment-support",
+        "title": "Credit Risk Assessment Support",
+        "image": "/service-photos/credit-risk-assessment-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/dispute-documentation",
+        "title": "Dispute Documentation",
+        "image": "/design-photography/5668507.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/revenue-schedule-preparation",
+        "title": "Revenue Schedule Preparation",
+        "image": "/design-photography/12911169.webp"
+      }
+    ]
+  }
+]
