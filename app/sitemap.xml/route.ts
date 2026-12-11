@@ -104,7 +104,7 @@ export function GET() {
   const oct27Paths = oct27BlogSlugs.map((slug) => `/blog/${slug}`);
   const oct13Paths = oct13BlogSlugs.map((slug) => `/blog/${slug}`);
   const sep4Paths = sep4BlogSlugs.map((slug) => `/blog/${slug}`);
-  const paths = [
+  const paths = ["/services/claims-administration-outsourcing","/services/billing-exception-handling","/services/billing-compliance-review","/services/automated-billing-workflow-setup","/services/billing-system-data-migration","/services/billing-performance-reporting","/services/credit-risk-assessment-support","/services/billing-audit-preparation","/services/billing-software-integration","/services/billing-process-optimization",
     "",
     "/services",
     "/blog",
