@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/utility-billing-services.before.md",
-  "before_sha256": "6a817f35f8698e0d702d1f59b52942f8fd8748882287ff48b8645ae012bd947a",
+  "before_sha256": "6cf28bb0f494bfec6d8d6a29ac2a700e2f6862ec9e2a41256f68d601e7f42fdf",
   "audit_path": "publishing/humanizer/utility-billing-services.audit.md",
-  "final_sha256": "6cf28bb0f494bfec6d8d6a29ac2a700e2f6862ec9e2a41256f68d601e7f42fdf",
+  "final_sha256": "8230e2b9f461fc108a830895e3488dd7be43c8285fe3722113f63f69ea131c2e",
   "passes": [
     "humanize",
     "audit",

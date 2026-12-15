@@ -122,7 +122,7 @@ export function Dec15Article({ article }: { article: Article }) {
         </details>
 
         <div className="dec15-layout">
-          <div className="dec15-body">
+          <div className="dec15-body" data-article-body>
             {sectionNodes}
             <section className="dec15-section dec15-references" aria-labelledby="references">
               <h2 id="references" tabIndex={-1}>References</h2>
