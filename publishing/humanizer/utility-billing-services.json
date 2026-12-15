@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/utility-billing-services.before.md",
+  "before_sha256": "6a817f35f8698e0d702d1f59b52942f8fd8748882287ff48b8645ae012bd947a",
+  "audit_path": "publishing/humanizer/utility-billing-services.audit.md",
+  "final_sha256": "6cf28bb0f494bfec6d8d6a29ac2a700e2f6862ec9e2a41256f68d601e7f42fdf",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Utility billing services",
+    "What are utility billing services?",
+    "Key components of utility billing",
+    "Concrete example: Secure login portal for utility bill payment",
+    "Benefits of secure online payment portals",
+    "Common challenges in utility billing management",
+    "Best practices for accurate and timely billing",
+    "Future trends in utility billing technology",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

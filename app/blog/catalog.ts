@@ -1,4 +1,5 @@
 import { blogPosts } from "../data";
+import { dec15BlogBatch } from "../dec15-blog";
 import aug20Meta from "../aug20-meta.json";
 import aug21Meta from "../aug21-meta.json";
 import { aug23BlogBatch } from "../aug23-blog";
@@ -44,6 +45,7 @@ import { nov08BlogBatch } from "../nov08-blog";
 import { nov03BlogBatch } from "../nov03-blog";
 import { oct27BlogBatch } from "../oct27-blog";
 const daily = [
+    ...dec15BlogBatch.map((p) => [p.slug, { title: p.title, description: p.description, published: p.published, image: p.featuredImage, minutes: p.minutes }] as const),
     ...nov19BlogBatch.map((p) => [p.slug, { title: p.title, description: p.description, published: p.published, image: p.featuredImage, minutes: p.minutes }] as const),
     ...nov24BlogBatch.map((p) => [p.slug, { title: p.title, description: p.description, published: p.published, image: p.featuredImage, minutes: p.minutes }] as const),
     ...nov23BlogBatch.map((p) => [p.slug, { title: p.title, description: p.description, published: p.published, image: p.featuredImage, minutes: p.minutes }] as const),
