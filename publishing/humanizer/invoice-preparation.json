@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/invoice-preparation.before.md",
+  "before_sha256": "5a5fafdab6bce608ed614aad01743b5005017049fded4e5c441c2630563226a1",
+  "audit_path": "publishing/humanizer/invoice-preparation.audit.md",
+  "final_sha256": "02f0db09bed4e721350e715c112f417a4452118b31991b280903ef60ca641032",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Invoice preparation",
+    "What is an invoice and its purpose?",
+    "Steps to prepare a professional invoice",
+    "Common elements included in invoices",
+    "Tools and templates for invoice creation",
+    "Tips for ensuring invoice accuracy",
+    "How clear invoices improve payment speed",
+    "Example: Sample invoice template with key fields",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
