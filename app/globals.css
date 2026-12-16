@@ -223,3 +223,7 @@ html:root body main > article.editorial-article > div.editorial-layout > div.edi
 html:root body main > section.tc-section > div.container > div.tc-section-head > div > p.tc-kicker{color:#8f532c!important}
 html:root body main > section.tc-testimonials > div.container > p.tc-kicker{color:#8f532c!important}
 html:root body main > section.tc-section > div.container.tc-check-grid > div > p.tc-kicker{color:#8f532c!important}
+
+/* Leave the description available to screen readers. */
+html:root body main figure.service-hero-figure > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+html:root body main figure.service-hero-figure{border-bottom:0!important;padding-bottom:0!important}
