@@ -13,6 +13,8 @@ export default function RootLayout({children}:{children:React.ReactNode}){return
           data-website-id="dc_w1j0fl8v4tkc74"
           data-domain="outsourcedbillingservices.com"
           strategy="afterInteractive"
-        /><PostCoverAssets /></body></html>}
+        /><PostCoverAssets /><Reader17 /></body></html>}
 
 import PostCoverAssets from "./PostCoverAssets";
+
+import Reader17 from "./Reader17";
