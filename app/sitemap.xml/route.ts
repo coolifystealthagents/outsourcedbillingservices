@@ -35,6 +35,7 @@ import { nov08BlogSlugs } from "../nov08-blog";
 import { nov03BlogSlugs } from "../nov03-blog";
 import { oct27BlogSlugs } from "../oct27-blog";
 import { oct5ResearchTopics } from "../oct5-research";
+import { dec16BlogSlugs } from "../dec16-blog";
 import { site, services, blogPosts, researchPosts } from "../data";
 import { redirectPaths } from "../route-aliases";
 export function GET() {
@@ -96,6 +97,7 @@ export function GET() {
   const nov07Paths = nov07BlogSlugs.map((slug) => `/blog/${slug}`);
   const nov10Paths = nov10BlogSlugs.map((slug) => `/blog/${slug}`);
   const nov11Paths = nov11BlogSlugs.map((slug) => `/blog/${slug}`);
+  const dec16Paths = dec16BlogSlugs.map((slug) => `/blog/${slug}`);
   const nov09Paths = nov09BlogSlugs.map((slug) => `/blog/${slug}`);
   const nov08Paths = nov08BlogSlugs.map((slug) => `/blog/${slug}`);
   const nov05Paths = nov05BlogSlugs.map((slug) => `/blog/${slug}`);
@@ -141,7 +143,7 @@ export function GET() {
     ...oct5Paths,
     ...oct8Paths,
     ...oct12Paths,
-    ...oct22Paths, ...oct13Paths, ...oct25Paths, ...oct26Paths, ...oct28Paths, ...nov02Paths, ...oct27Paths, ...nov05Paths, ...nov06Paths, ...nov07Paths, ...nov08Paths, ...nov09Paths, ...nov10Paths, ...nov11Paths,
+    ...oct22Paths, ...oct13Paths, ...oct25Paths, ...oct26Paths, ...oct28Paths, ...nov02Paths, ...oct27Paths, ...nov05Paths, ...nov06Paths, ...nov07Paths, ...nov08Paths, ...nov09Paths, ...nov10Paths, ...nov11Paths, ...dec16Paths,
   ];
   const oct5ReleasePaths = new Set([
     ...oct5BlogSlugs.map((slug) => `/blog/${slug}`),
