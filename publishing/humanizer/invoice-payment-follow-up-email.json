@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/invoice-payment-follow-up-email.before.md",
+  "before_sha256": "cd9f6e5c2ae41d228ae1ad97477c82a7d0648a1e650ac011e518f22bcdd1f74a",
+  "audit_path": "publishing/humanizer/invoice-payment-follow-up-email.audit.md",
+  "final_sha256": "794aa12a4304974986af5bb146d05c308fec8251c61e61bf71bdec8a3dbbceb3",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Invoice payment follow up email",
+    "Why timely payment follow up matters",
+    "Types of payment reminder emails",
+    "Crafting effective payment follow up messages",
+    "Sample email templates for different scenarios",
+    "Best practices to maintain customer relationships",
+    "Legal considerations in payment follow up communication",
+    "FAQ: How to write polite yet firm payment reminder emails",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
