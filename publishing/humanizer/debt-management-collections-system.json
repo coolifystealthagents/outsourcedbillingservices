@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/debt-management-collections-system.before.md",
+  "before_sha256": "a80760f5273986d45352892de9db2d1456b424e129d40bfd552936a8f10215f1",
+  "audit_path": "publishing/humanizer/debt-management-collections-system.audit.md",
+  "final_sha256": "91573f3aecc2d4144b1e35207bc6021a32f4f18f0ecfdcacf02eea8f81ff22fc",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Debt Management Collections System",
+    "Overview of Debt Management and Collections Systems",
+    "How Debt Management Systems Support Collections",
+    "Key Features of Effective Collections Systems",
+    "Resources Available for Borrowers Facing Debt",
+    "Benefits of Using a Debt Management System",
+    "Challenges and Compliance Considerations",
+    "Frequently Asked Questions",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
