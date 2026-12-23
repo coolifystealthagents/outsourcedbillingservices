@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Prepare & bill",
+    "items": [
+      {
+        "path": "/services/invoice-preparation",
+        "title": "Invoice Preparation",
+        "description": "Prepare invoice records from approved source inputs for the designated reviewer.",
+        "image": "/service-overview/c317b7b906ac.webp"
+      },
+      {
+        "path": "/services/subscription-billing-support",
+        "title": "Subscription Billing Support",
+        "description": "Maintain recurring billing schedules and document approved subscription changes.",
+        "image": "/service-overview/fd76ffa54339.webp"
+      },
+      {
+        "path": "/services/usage-billing-administration",
+        "title": "Usage Billing Administration",
+        "description": "Compile usage records against approved billing rules and flag discrepancies.",
+        "image": "/service-overview/206275be0987.webp"
+      },
+      {
+        "path": "/services/revenue-schedule-preparation",
+        "title": "Revenue Schedule Preparation",
+        "description": "Prepare source-linked revenue schedule records for finance-team review.",
+        "image": "/service-overview/72438708529c.webp"
+      },
+      {
+        "path": "/services/month-end-billing-support",
+        "title": "Month-End Billing Support",
+        "description": "Organize month-end billing records, open items and close checklist evidence.",
+        "image": "/service-overview/25f012314746.webp"
+      },
+      {
+        "path": "/services/claims-administration-outsourcing",
+        "title": "Claims Administration Outsourcing",
+        "description": "Organize claims records and coordinate approved administrative follow-up.",
+        "image": "/service-overview/b9dc590ffb09.webp"
+      }
+    ]
+  },
+  {
+    "name": "Record & reconcile",
+    "items": [
+      {
+        "path": "/services/billing-reconciliation",
+        "title": "Billing Reconciliation",
+        "description": "Compare billing records with approved source transactions and flag unmatched items.",
+        "image": "/service-overview/220894b8af25.webp"
+      },
+      {
+        "path": "/services/payment-posting",
+        "title": "Payment Posting",
+        "description": "Match approved payment evidence to account records and flag unmatched receipts.",
+        "image": "/service-overview/0fc8f85e1bdd.webp"
+      },
+      {
+        "path": "/services/billing-data-quality-review",
+        "title": "Billing Data Quality Review",
+        "description": "Check required billing fields and flag incomplete or inconsistent source records.",
+        "image": "/service-overview/a8fc7be266d0.webp"
+      },
+      {
+        "path": "/services/credit-memo-administration",
+        "title": "Credit Memo Administration",
+        "description": "Prepare credit memo records with supporting evidence for authorized approval.",
+        "image": "/service-overview/788f3f5e0b00.webp"
+      },
+      {
+        "path": "/services/billing-audit-preparation",
+        "title": "Billing Audit Preparation",
+        "description": "Organize transaction records, supporting evidence and audit requests for the reviewer.",
+        "image": "/service-overview/c15ee4de8b63.webp"
+      }
+    ]
+  },
+  {
+    "name": "Resolve & follow up",
+    "items": [
+      {
+        "path": "/services/billing-exception-handling",
+        "title": "Billing Exception Handling",
+        "description": "Investigate discrepancies, document exceptions and prepare corrections for approval.",
+        "image": "/service-overview/0d3a9fcf5c95.webp"
+      },
+      {
+        "path": "/services/customer-billing-support",
+        "title": "Customer Billing Support",
+        "description": "Coordinate routine account inquiries, record responses and route billing disputes.",
+        "image": "/service-overview/21375284b57c.webp"
+      },
+      {
+        "path": "/services/collections-follow-up",
+        "title": "Collections Follow-Up",
+        "description": "Track verified outstanding balances and send approved reminders within agreed limits.",
+        "image": "/service-overview/d9aeb09a2129.webp"
+      },
+      {
+        "path": "/services/dispute-documentation",
+        "title": "Dispute Documentation",
+        "description": "Organize disputed charges, supporting documents and the decision owner’s next action.",
+        "image": "/service-overview/13df48dad66b.webp"
+      },
+      {
+        "path": "/services/credit-risk-assessment-support",
+        "title": "Credit Risk Assessment Support",
+        "description": "Compile payment history and supporting credit-risk records for authorized review.",
+        "image": "/service-overview/b525e326a1cb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Systems, controls & reporting",
+    "items": [
+      {
+        "path": "/services/automated-billing-workflow-setup",
+        "title": "Automated Billing Workflow Setup",
+        "description": "Configure approved billing workflows and document integration checks for the system owner.",
+        "image": "/service-overview/5a8326e892d6.webp"
+      },
+      {
+        "path": "/services/billing-software-integration",
+        "title": "Billing Software Integration Support",
+        "description": "Coordinate approved billing system connections and document synchronization exceptions.",
+        "image": "/service-overview/5f9ca21d0a05.webp"
+      },
+      {
+        "path": "/services/billing-system-data-migration",
+        "title": "Billing System Data Migration",
+        "description": "Prepare migration files, validate mapped fields and record unresolved data exceptions.",
+        "image": "/service-overview/92ff2f44f0b9.webp"
+      },
+      {
+        "path": "/services/billing-process-optimization",
+        "title": "Billing Process Optimization",
+        "description": "Document recurring billing steps and prepare workflow improvement suggestions for review.",
+        "image": "/service-overview/c2e6f5006c22.webp"
+      },
+      {
+        "path": "/services/billing-performance-reporting",
+        "title": "Billing Performance Reporting",
+        "description": "Compile defined billing metrics and maintain reporting records for the finance team.",
+        "image": "/service-overview/bf62b69f47b0.webp"
+      },
+      {
+        "path": "/services/billing-compliance-review",
+        "title": "Billing Compliance Review",
+        "description": "Compile billing procedure evidence and flag potential gaps for authorized compliance review.",
+        "image": "/service-overview/d2b337f95fc4.webp"
+      }
+    ]
+  }
+]

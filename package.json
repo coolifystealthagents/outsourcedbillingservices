@@ -11,8 +11,8 @@
     "test:contact": "node tests/contact-submission.test.mjs"
   },
   "dependencies": {
-    "@next/third-parties": "^15.1.6",
-    "next": "15.5.28",
+    "@next/third-parties": "15.5.31",
+    "next": "15.5.31",
     "postcss": "8.5.23",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

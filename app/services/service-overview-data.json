@@ -1,0 +1,73 @@
+{
+  "heading": "Bring clarity to your billing queue.",
+  "intro": "Organize invoice preparation, payment records, reconciliation and account follow-through using approved source material and clear review thresholds.",
+  "directory": "Billing support services",
+  "dirIntro": "Explore the work your team can delegate within an agreed scope.",
+  "scopeTitle": "Review-ready billing administration",
+  "scopeIntro": "Agree on the expected output, access arrangements and the person responsible for reviewing each assignment.",
+  "scope": [
+    [
+      "Invoice preparation, subscription and usage records",
+      "Define recurring tasks, required inputs and approved communication procedures."
+    ],
+    [
+      "Payment posting, reconciliation and customer billing follow-up",
+      "Organize records, track assigned work and bring open questions to the named reviewer."
+    ],
+    [
+      "Decisions and approvals",
+      "Pricing, refunds, write-offs, financial authorization and final accounting decisions remain with your authorized finance team."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the assignment",
+      "Start with a invoice or reconciliation queue. Agree on workload, priorities and the expected output."
+    ],
+    [
+      "Match relevant experience",
+      "Discuss the systems, coverage hours and experience required for a realistic assignment."
+    ],
+    [
+      "Set up the handoff",
+      "Confirm approved billing platforms, source documents and exception thresholds. Start with a representative assignment."
+    ],
+    [
+      "Review and refine",
+      "With your designated owner, review record accuracy, outstanding exceptions and approval handoffs before expanding the scope."
+    ]
+  ],
+  "faqIntro": "Set clear expectations for the assignment, permissions and review process.",
+  "faq": [
+    [
+      "Can we start with a invoice or reconciliation queue?",
+      "Yes. Agree on the recurring tasks, expected output and named reviewer before adding related work."
+    ],
+    [
+      "Can the assistant use our existing systems?",
+      "Discuss approved billing platforms, source documents and exception thresholds during scoping. Your team controls access and training."
+    ],
+    [
+      "Who approves the completed work?",
+      "Pricing, refunds, write-offs, financial authorization and final accounting decisions remain with your authorized finance team."
+    ],
+    [
+      "How should we prepare for the first conversation?",
+      "Bring the expected workload, a redacted example and the review criteria. Discuss how to review record accuracy, outstanding exceptions and approval handoffs."
+    ]
+  ],
+  "close": [
+    "Discuss the work you need to hand over.",
+    "Share your recurring tasks, systems, coverage requirements and review arrangements to establish a defined role."
+  ],
+  "ctaLabel": "Book a Free Consultation",
+  "heroId": "",
+  "ctaId": "",
+  "scopeCtaId": "",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Two colleagues checking figures with a calculator and laptop",
+    "width": 1320,
+    "height": 994
+  }
+}

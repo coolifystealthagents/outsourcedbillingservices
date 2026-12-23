@@ -11,7 +11,7 @@ const whatsNext = readFileSync(new URL('../app/thanks-whats-next/page.tsx', impo
 const bookingComponents = readFileSync(new URL('../app/booking-components.tsx', import.meta.url), 'utf8');
 const standardContactForm = readFileSync(new URL('../app/contact-us/StandardContactForm.tsx', import.meta.url), 'utf8');
 const acrClient = readFileSync(new URL('../app/acr-client.tsx', import.meta.url), 'utf8');
-const servicesIndex = readFileSync(new URL('../app/services/page.tsx', import.meta.url), 'utf8');
+const servicesIndex = readFileSync(new URL('../app/services/service-overview-data.json', import.meta.url), 'utf8');
 const serviceDetail = readFileSync(new URL('../app/services/[slug]/page.tsx', import.meta.url), 'utf8');
 const notFoundPage = readFileSync(new URL('../app/not-found.tsx', import.meta.url), 'utf8');
 const contactCss = readFileSync(new URL('../app/contact-us/contact.css', import.meta.url), 'utf8');
@@ -161,8 +161,8 @@ assert.match(globalCss, /@media\(prefers-reduced-motion:reduce\)/, 'stylesheet m
 assert.match(globalCss, /\.sa-testimonial-track\{animation:none\}/, 'reduced motion must stop testimonial animation');
 assert.match(globalCss, /\.sa-testimonial-viewport\{overflow-x:auto/, 'reduced motion must expose reviews as a horizontally scrollable list');
 assert.doesNotMatch(contact, /reliable cash flow|turn activity into cash flow|throughput grows/i, 'Contact Us copy must not promise unsubstantiated cash-flow or throughput outcomes');
-assert.match(servicesIndex, /How to choose a billing support lane/, 'service index must provide decision support beyond a card directory');
-assert.match(servicesIndex, /What to prepare before scoping/, 'service index must provide operational onboarding guidance');
+assert.match(servicesIndex, /Review-ready billing administration/, 'service index must provide decision support beyond a card directory');
+assert.match(servicesIndex, /How should we prepare for the first conversation/, 'service index must provide operational onboarding guidance');
 for (const heading of ['Who this service is for', 'The operating problem', 'Scope of support', 'Inputs and access', 'Questions before launch', 'Workflow', 'Review-ready deliverables', 'Boundaries and owner decisions', 'Quality controls', 'Practical examples', 'Frequently asked questions', 'Related billing services']) assert.match(serviceDetail, new RegExp(heading), `service detail must include ${heading}`);
 assert.match(notFoundPage, /Page not found/, 'site must provide a branded 404 heading');
 assert.match(notFoundPage, /href="\/services"/, 'branded 404 must provide a service recovery link');
