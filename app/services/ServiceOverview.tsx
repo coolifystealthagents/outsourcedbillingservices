@@ -27,7 +27,9 @@ export default function ServiceOverview({ extra, breadcrumb, scopeNote }: { extr
               <Link id={data.heroId || undefined} className={styles.secondary} href="/contact-us">Contact us <span aria-hidden="true">↗</span></Link>
             </div>
           </div>
-          <Image className={styles.heroImage} src={data.hero.src} alt={data.hero.alt} width={data.hero.width} height={data.hero.height} priority unoptimized sizes="(max-width: 850px) calc(100vw - 36px), 44vw" />
+          <img className={styles.heroImage} src={data.hero.src} alt={data.hero.alt} width={data.hero.width} height={data.hero.height}
+            srcSet="/service-overview/hero-640.webp 640w, /service-overview/hero-800.webp 800w, /service-overview/hero-1000.webp 1000w, /service-overview/hero.webp 1320w" sizes="(max-width: 850px) calc(100vw - 36px), (max-width: 1280px) 43vw, 540px"
+            loading="eager" decoding="async" fetchPriority="high" />
         </div>
       </section>
 
