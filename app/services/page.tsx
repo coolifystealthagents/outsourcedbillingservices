@@ -9,5 +9,5 @@ export const metadata = {
 };
 
 export default function ServicesPage() {
-  return <><Header/><main className="billing-directory"><ServiceOverview/></main><Footer/></>;
+  return <><Header/><main className="billing-directory" data-typography-page="services"><ServiceOverview/></main><Footer/></>;
 }

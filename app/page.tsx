@@ -54,7 +54,7 @@ export default function Home() {
 
   return <>
     <Header />
-    <main className="billing-home" data-release="billing-desk-2026-07" data-gi-rollout="two-illustration-packs-one-icon-pack">
+    <main className="billing-home" data-release="billing-desk-2026-07" data-gi-rollout="two-illustration-packs-one-icon-pack" data-typography-page="home">
       <JsonLd data={schema} />
 
       <section className="billing-hero">
