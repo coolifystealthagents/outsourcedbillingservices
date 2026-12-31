@@ -1,0 +1,34 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/reconciliation-billing.before.md",
+  "before_sha256": "fa9b4772e89bc2fd29b67de58791766aaeceeb61cf488a53a1876eb65ab9738a",
+  "audit_path": "publishing/humanizer/reconciliation-billing.audit.md",
+  "final_sha256": "c70b8fdd0572abee518eb0b4b33bac1147c624912d11b2972b5e3c2b615dec9d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Reconciliation Billing",
+    "What Is Reconciliation Billing?",
+    "Why Reconciliation Matters",
+    "Steps in Billing Reconciliation",
+    "Step 1: Gather the Records",
+    "Step 2: Match Payments to Invoices",
+    "Step 3: Verify Each Invoice",
+    "Step 4: Find and Explain the Gaps",
+    "Step 5: Fix Errors and Record the Change",
+    "Step 6: Review and Sign Off",
+    "Common Challenges in Billing Reconciliation",
+    "Tools for Billing Reconciliation",
+    "Best Practices for Billing Reconciliation",
+    "Impact on Financial Accuracy and Reporting",
+    "Frequently Asked Questions",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
